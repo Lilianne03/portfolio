@@ -178,12 +178,12 @@ button:hover {
     background-color: #af61d7;
 }
 
-#footer{
+.footer{
     text-align: center;
 }
 
 
-/* Project01 */
+/* Projects */
 .project01{
     margin:30px 10%;
     max-width: 100%;
@@ -288,23 +288,172 @@ blockquote {
     color: #555555;
 }
 
+.footer{
+    text-align: center;
+}
 
 
+@media (min-width: 1440px) {
+    body {
+        font-size: 18px;
+    }
 
+    .header,
+    main,
+    .footer {
+        max-width: 1320px;
+    }
+
+    main.project-page {
+        max-width: 950px;
+    }
+
+    .profilephoto {
+        width: 440px;
+        height: 460px;
+    }
+
+    .project-img {
+        height: 320px;
+    }
+}
+
+/* Full HD monitors, projectors and TVs (1920px and wider).
+   Most presentation screens and projectors are 1920px wide. */
+@media (min-width: 1920px) {
+    body {
+        font-size: 21px;
+    }
+
+    .header,
+    main,
+    .footer {
+        max-width: 1600px;
+    }
+
+    main.project-page {
+        max-width: 1150px;
+    }
+
+    section {
+        margin-bottom: 80px;
+    }
+
+    .profilephoto {
+        width: 520px;
+        height: 540px;
+    }
+
+    .project-img {
+        height: 380px;
+    }
+
+    .project-hero {
+        height: 480px;
+    }
+}
+
+/* 27" and larger monitors, and 4K TVs (2560px and wider) */
+@media (min-width: 2560px) {
+    body {
+        font-size: 27px;
+    }
+
+    .header,
+    main,
+    .footer {
+        max-width: 2200px;
+    }
+
+    main.project-page {
+        max-width: 1500px;
+    }
+
+    section {
+        margin-bottom: 110px;
+    }
+
+    .profilephoto {
+        width: 680px;
+        height: 710px;
+    }
+
+    .project-img {
+        height: 500px;
+    }
+
+    .project-hero {
+        height: 620px;
+    }
+}
+
+/* Tablets (1024px and narrower) */
+@media (max-width: 1024px) {
+    .profilephoto {
+        width: 300px;
+        height: 320px;
+    }
+
+    #contact {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Phones and small tablets (768px and narrower) */
 @media (max-width: 768px) {
-    .header {
-        padding: 10px 16px;
+    section {
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        font-size: 150%;
+    }
+
+    .homepage {
+        font-size: 140%;
     }
 
     .banner {
         flex-direction: column;
+        gap: 20px;
     }
 
+    .banner h1 {
+        font-size: 170%;
+    }
+
+    .profilephoto {
+        width: 100%;
+        max-width: 400px;
+        height: auto;              /* keeps the photo's own shape */
+    }
+
+    /* Project cards stack: 1st on top, 2nd in the middle, 3rd at the bottom */
     .flex-container {
         grid-template-columns: 1fr;
     }
 
-    .profilephoto {
-        margin: 10px 0;
+    .project-img {
+        height: 220px;
+    }
+
+    #key-skills {
+        grid-template-columns: 1fr;
+    }
+
+    #contact {
+        padding: 30px 20px;
+    }
+
+    .projects h1 {
+        font-size: 170%;
+    }
+
+    .project-hero {
+        height: 220px;
+    }
+
+    .facts th {
+        width: 35%;
     }
 }
