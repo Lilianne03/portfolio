@@ -94,7 +94,7 @@ header nav a {
     height: 280px;
     object-fit:cover;
     border-radius: 12px;
-    border-style:groove;
+    border-style:hidden;
 }
 .project:hover {
     color: #7b3a9e;
