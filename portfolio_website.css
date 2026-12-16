@@ -108,7 +108,7 @@ header nav a {
 }
 
 .soon-message {
-    display: none;
+    display:none;
     margin: 0 0 10px;
     font-weight: bold;
     text-align: center;
